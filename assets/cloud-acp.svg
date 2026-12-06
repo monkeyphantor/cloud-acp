@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Cloud ACP</title>
+  <circle cx="64" cy="64" r="60" fill="#000"/>
+  <path d="M37 68a16 16 0 0 1 15-16 21 21 0 0 1 39 5 13 13 0 0 1-2 26H51a15 15 0 0 1-14-15Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M48 94h32" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4"/>
+  <text x="64" y="75" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1" text-anchor="middle">ACP</text>
+</svg>

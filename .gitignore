@@ -1,0 +1,9 @@
+# Keep the repository intentionally limited to its source and documentation.
+*
+!.gitignore
+!README.md
+!acp_core.py
+!azure_acp.py
+!bedrock_acp.py
+!assets/
+!assets/cloud-acp.svg
